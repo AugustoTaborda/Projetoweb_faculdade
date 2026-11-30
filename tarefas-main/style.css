@@ -1,0 +1,247 @@
+/* =====================================================================
+   MISSÃO 6 (CSS): ESTILIZEM A PÁGINA
+
+   A estrutura (HTML) já está pronta e as classes já estão no lugar.
+   Aqui embaixo cada classe tem um bloco vazio esperando por vocês.
+
+   Como preencher: escrevam as propriedades ENTRE as chaves { }.
+   Cada linha tem o formato   propriedade: valor;
+
+   Exemplo:
+
+     .cartao {
+       background: white;
+       padding: 24px;
+     }
+
+   As dicas em cada bloco são só sugestões. O visual é do grupo!
+   A "colinha" de propriedades está no arquivo TRABALHO.md.
+   ===================================================================== */
+
+
+/* ---------------------------------------------------------------------
+   A PÁGINA
+   --------------------------------------------------------------------- */
+
+/* A página inteira (o fundo atrás de tudo).
+   Dicas: background, color, font-family, margin, padding */
+body {
+   background: #eef2f7;
+   color: #1f2937;
+   font-family: Arial, sans-serif;
+   margin: 0;
+   padding: 24px;
+}
+
+/* A caixa central, onde fica a lista inteira.
+   Dicas: background, max-width, margin (use "0 auto" para centralizar),
+          padding, border-radius, box-shadow */
+.cartao {
+   background: white;
+   max-width: 560px;
+   margin: 0 auto;
+   padding: 24px;
+   border-radius: 12px;
+   box-shadow: 0 4px 16px lightgray;
+}
+
+/* O título grande da página.
+   Dicas: color, font-size, text-align, margin */
+.titulo-pagina {
+   color: #2563eb;
+   font-size: 28px;
+   text-align: center;
+   margin: 0 0 8px;
+}
+
+/* A frase "Lista de: nome do grupo", embaixo do título.
+   Dicas: color, font-size, margin */
+.dono {
+   color: gray;
+   font-size: 14px;
+   text-align: center;
+   margin: 0 0 20px;
+}
+
+/* O rodapé com o nome dos integrantes.
+   Dicas: color, font-size, text-align, margin-top */
+.rodape {
+   color: gray;
+   font-size: 14px;
+   text-align: center;
+   margin-top: 24px;
+}
+
+
+/* ---------------------------------------------------------------------
+   O FORMULÁRIO
+   --------------------------------------------------------------------- */
+
+/* A linha que junta o campo de texto, a prioridade e o botão.
+   Dicas: display (use "flex" para ficarem lado a lado), gap */
+.formulario {
+   display: flex;
+   gap: 8px;
+}
+
+/* O campo de texto e a caixa de prioridade.
+   Dicas: padding, border, border-radius, font-size */
+.campo {
+   padding: 10px;
+   border: 1px solid #cbd5e1;
+   border-radius: 8px;
+   font-size: 16px;  
+}
+
+/* O botão "Adicionar".
+   Dicas: background, color, border, border-radius, padding,
+          font-size, font-weight, cursor (use "pointer") */
+.botao-adicionar {
+   background: #2563eb;
+   color: white;
+   border: none;
+   border-radius: 8px;
+   padding: 10px 16px;
+   font-size: 16px;
+   font-weight: bold;
+   cursor: pointer;
+}
+
+/* O botão "Adicionar" quando o mouse está em cima.
+   Dicas: background, opacity */
+.botao-adicionar:hover {
+   background: #1d4ed8;
+}
+
+
+/* ---------------------------------------------------------------------
+   AVISOS E CONTADOR
+   --------------------------------------------------------------------- */
+
+/* A caixa de avisos e mensagens de erro.
+   Dicas: background, color, padding, border-radius, margin-top */
+.aviso {
+   background: #fef3c7;
+   color: #92400e;
+   padding: 10px;
+   border-radius: 8px;
+   margin-top: 12px;
+}
+
+/* O contador de tarefas (só aparece se o grupo fizer o desafio opcional).
+   Dicas: font-size, font-weight, margin-top */
+.contador {
+   font-size: 14px;
+   font-weight: bold;
+   margin-top: 16px;
+}
+
+
+/* ---------------------------------------------------------------------
+   A LISTA DE TAREFAS
+   --------------------------------------------------------------------- */
+
+/* A lista inteira (o <ul>).
+   Dicas: list-style (use "none" para tirar as bolinhas), padding, margin */
+.lista {
+   list-style: none;
+   padding: 0;
+   margin: 12px 0 0;
+}
+
+/* Cada tarefa da lista (cada <li>).
+   Dicas: display (use "flex" para ficar tudo na mesma linha), gap,
+          align-items (use "center"), padding, margin-bottom,
+          border, border-radius, background */
+.tarefa {
+   display: flex;
+   gap: 8px;
+   align-items: center;
+   padding: 12px;
+   margin-bottom: 8px;
+   border: 1px solid #e2e8f0;
+   border-radius: 8px;
+   background: #f8fafc;
+}
+
+/* O texto da tarefa.
+   Dicas: flex (use "1" para o texto ocupar o espaço que sobrar), font-size */
+.titulo {
+   flex: 1;
+   font-size: 16px;
+}
+
+/* A etiqueta que mostra a prioridade ("Baixa", "Média" ou "Alta").
+   Dicas: background, padding, border-radius, font-size */
+.etiqueta {
+   background: #e2e8f0;
+   padding: 4px 8px;
+   border-radius: 999px;
+   font-size: 12px;
+}
+
+/* Tarefa de prioridade BAIXA.
+   Dica: border-left (exemplo: 6px solid green) */
+.prioridade-baixa {
+   border-left: 6px solid green;
+}
+
+/* Tarefa de prioridade MÉDIA.
+   Dica: border-left (exemplo: 6px solid orange) */
+.prioridade-media {
+   border-left: 6px solid orange;
+}
+
+/* Tarefa de prioridade ALTA.
+   Dica: border-left (exemplo: 6px solid red) */
+.prioridade-alta {
+   border-left: 6px solid red;
+}
+
+/* Tarefa que já foi concluída.
+   Dicas: opacity (exemplo: 0.5), text-decoration (use "line-through"
+          para riscar o texto) */
+.concluida {
+   opacity: 0.5;
+   text-decoration: line-through;
+}
+
+/* O botão "Concluir" de cada tarefa.
+   Dicas: background, color, border, border-radius, padding, cursor */
+.botao-concluir {
+   background: #16a34a;
+   color: white;
+   border: none;
+   border-radius: 6px;
+   padding: 6px 10px;
+   cursor: pointer;
+}
+
+/* O botão "Apagar" de cada tarefa.
+   Dicas: background, color, border, border-radius, padding, cursor */
+.botao-apagar {
+   background: #dc2626;
+   color: white;
+   border: none;
+   border-radius: 6px;
+   padding: 6px 10px;
+   cursor: pointer;
+}
+
+/* A mensagem que aparece quando a lista está vazia.
+   Dicas: color, text-align, padding */
+.vazio {
+   color: gray;
+   text-align: center;
+   padding: 16px;
+}
+
+
+/* =====================================================================
+   JÁ ESTÁ PRONTO - NÃO APAGUEM
+   Esconde a caixa de aviso e o contador quando eles estão sem texto.
+   ===================================================================== */
+.aviso:empty,
+.contador:empty {
+  display: none;
+}
