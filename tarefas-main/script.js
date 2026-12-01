@@ -57,7 +57,7 @@ async function carregarLista() {
 async function adicionarTarefa() {
   // Passo 1: use a peça lerTitulo() e guarde o resultado
   //          em uma variável chamada titulo.
-  const  titulo = lerTitulo
+  const  titulo = lerTitulo();
   // Passo 2: use a peça lerPrioridade() e guarde o resultado
   //          em uma variável chamada prioridade.
   const prioridade = lerPrioridade();
